@@ -1,0 +1,63 @@
+{
+"id": "JON",
+"name": "Jona",
+"language": "de",
+"chapters": [
+{"number": 1, "verses": [
+  {"number": 1, "start": "p", "text": "Da kam das Wort des HERRN zu Jona, dem Sohn Amittais:", "notes": ["Jona lebte zur Zeit König Jerobeams II. von Israel, siehe 2. Könige 14,25."]},
+  {"number": 2, "start": "", "text": "„Steh auf, geh nach Ninive, der großen Stadt, und rufe gegen sie aus, dass ihre Bosheit vor mich heraufgekommen ist!“", "god": [[0, 117]], "notes": ["Ninive war eine Hauptstadt der Assyrer, der schlimmsten Feinde Israels. Es lag beim heutigen Mossul im Irak."]},
+  {"number": 3, "start": "", "text": "Jona aber stand auf, um nach Tarschisch zu fliehen, weg vom Angesicht des HERRN. Er ging nach Joppe hinab und fand ein Schiff, das nach Tarschisch fuhr. Er bezahlte das Fahrgeld und stieg hinein, um mit ihnen nach Tarschisch zu fahren, weg vom Angesicht des HERRN.", "notes": ["Tarschisch lag weit im Westen, wohl in Spanien. Ninive lag im Osten: Jona will genau in die andere Richtung."]},
+  {"number": 4, "start": "p", "text": "Aber der HERR warf einen großen Wind auf das Meer. Es entstand ein gewaltiger Sturm auf dem Meer, und das Schiff drohte zu zerbrechen."},
+  {"number": 5, "start": "", "text": "Da bekamen die Seeleute Angst, und sie schrien, jeder zu seinem Gott. Sie warfen die Ladung, die im Schiff war, ins Meer, um es zu erleichtern. Jona aber war in den untersten Raum des Schiffes hinabgestiegen, hatte sich hingelegt und schlief fest."},
+  {"number": 6, "start": "", "text": "Da trat der Kapitän zu ihm heran und sagte zu ihm: „Was ist mit dir, dass du so fest schläfst? Steh auf, ruf zu deinem Gott! Vielleicht denkt dieser Gott an uns, sodass wir nicht umkommen.“"},
+  {"number": 7, "start": "", "text": "Und sie sagten einer zum anderen: „Kommt, wir wollen Lose werfen, damit wir erfahren, durch wessen Schuld uns dieses Unglück trifft!“ Sie warfen Lose, und das Los fiel auf Jona."},
+  {"number": 8, "start": "", "text": "Da sagten sie zu ihm: „Sag uns doch, durch wessen Schuld uns dieses Unglück trifft! Was ist dein Beruf, und woher kommst du? Was ist dein Land, und aus welchem Volk bist du?“"},
+  {"number": 9, "start": "", "text": "Er sagte zu ihnen: „Ein Hebräer bin ich, und den HERRN fürchte ich, den Gott des Himmels, der das Meer und das trockene Land gemacht hat.“"},
+  {"number": 10, "start": "", "text": "Da fürchteten sich die Männer sehr und sagten zu ihm: „Was hast du da getan!“ Denn die Männer wussten, dass er vor dem Angesicht des HERRN floh; denn er hatte es ihnen gesagt."},
+  {"number": 11, "start": "", "text": "Und sie sagten zu ihm: „Was sollen wir mit dir tun, damit das Meer von uns ablässt und still wird?“ Denn das Meer tobte immer heftiger."},
+  {"number": 12, "start": "", "text": "Er sagte zu ihnen: „Hebt mich hoch und werft mich ins Meer! Dann lässt das Meer von euch ab und wird still. Denn ich weiß, dass dieser große Sturm meinetwegen über euch gekommen ist.“"},
+  {"number": 13, "start": "", "text": "Die Männer aber ruderten mit aller Kraft, um ans trockene Land zurückzukommen. Aber sie konnten es nicht, denn das Meer tobte immer heftiger gegen sie."},
+  {"number": 14, "start": "", "text": "Da riefen sie zum HERRN und sagten: „Ach, HERR, lass uns doch nicht umkommen wegen des Lebens dieses Mannes, und leg kein unschuldiges Blut auf uns! Denn du, HERR, hast getan, wie es dir gefiel.“"},
+  {"number": 15, "start": "", "text": "Dann hoben sie Jona hoch und warfen ihn ins Meer. Da hörte das Meer auf zu toben."},
+  {"number": 16, "start": "", "text": "Und die Männer bekamen große Furcht vor dem HERRN. Sie schlachteten dem HERRN ein Opfer und machten Gelübde."},
+  {"number": 17, "start": "p", "text": "Der HERR aber ließ einen großen Fisch kommen, um Jona zu verschlingen. Und Jona war drei Tage und drei Nächte im Bauch des Fisches.", "notes": ["Siehe Matthäus 12,40. In der hebräischen Bibel beginnt hier Kapitel 2."]}
+]},
+{"number": 2, "verses": [
+  {"number": 1, "start": "p", "text": "Und Jona betete zum HERRN, seinem Gott, aus dem Bauch des Fisches."},
+  {"number": 2, "start": "", "text": "Er sagte:\n„In meiner Not rief ich zum HERRN,\nund er antwortete mir.\nAus dem Schoß des Totenreichs schrie ich um Hilfe,\nund du hörtest meine Stimme.", "notes": ["Jonas Gebet nimmt viele Worte aus den Psalmen auf."]},
+  {"number": 3, "start": "l", "text": "Du warfst mich in die Tiefe,\nmitten ins Herz der Meere,\nund die Strömung umschloss mich.\nAlle deine Brandungen und deine Wellen\ngingen über mich hinweg."},
+  {"number": 4, "start": "l", "text": "Ich aber sagte: ‚Ich bin verstoßen,\nweg von deinen Augen.\nDoch wieder will ich blicken\nzu deinem heiligen Tempel.‘"},
+  {"number": 5, "start": "l", "text": "Wasser umgab mich bis an die Kehle,\ndie Tiefe umschloss mich,\nSeetang war um meinen Kopf geschlungen."},
+  {"number": 6, "start": "l", "text": "Zu den Wurzeln der Berge sank ich hinab,\ndie Riegel der Erde schlossen sich hinter mir für immer.\nDa holtest du mein Leben aus der Grube herauf,\nHERR, mein Gott!"},
+  {"number": 7, "start": "l", "text": "Als meine Seele in mir verzagte,\ndachte ich an den HERRN,\nund mein Gebet kam zu dir,\nin deinen heiligen Tempel."},
+  {"number": 8, "start": "l", "text": "Die, die sich an nichtige Götzen klammern,\nverlassen ihre Gnade.", "notes": ["Das heißt: den, der ihnen gnädig ist."]},
+  {"number": 9, "start": "l", "text": "Ich aber will dir opfern\nmit lautem Dank.\nWas ich gelobt habe, will ich erfüllen.\nDie Rettung kommt vom HERRN!“"},
+  {"number": 10, "start": "p", "text": "Da redete der HERR zu dem Fisch, und er spuckte Jona ans trockene Land."}
+]},
+{"number": 3, "verses": [
+  {"number": 1, "start": "p", "text": "Und das Wort des HERRN kam zum zweiten Mal zu Jona:"},
+  {"number": 2, "start": "", "text": "„Steh auf, geh nach Ninive, der großen Stadt, und rufe ihr die Botschaft aus, die ich dir sage!“", "god": [[0, 96]]},
+  {"number": 3, "start": "", "text": "Da stand Jona auf und ging nach Ninive, wie der HERR es gesagt hatte. Ninive aber war eine überaus große Stadt, drei Tagereisen groß.", "notes": ["Wörtlich: „eine große Stadt für Gott“."]},
+  {"number": 4, "start": "", "text": "Jona fing an, in die Stadt hineinzugehen, eine Tagereise weit, und rief aus: „Noch vierzig Tage, und Ninive wird zerstört!“", "notes": ["Dasselbe hebräische Wort kann auch „umgewandelt“ heißen."]},
+  {"number": 5, "start": "", "text": "Und die Leute von Ninive glaubten Gott. Sie riefen ein Fasten aus und zogen Sackleinen an, vom Größten bis zum Kleinsten.", "notes": ["Siehe Matthäus 12,41."]},
+  {"number": 6, "start": "", "text": "Als die Nachricht den König von Ninive erreichte, stand er von seinem Thron auf, legte seinen Mantel ab, hüllte sich in Sackleinen und setzte sich in die Asche."},
+  {"number": 7, "start": "", "text": "Er ließ in Ninive ausrufen und sagen: „Auf Befehl des Königs und seiner Großen: Mensch und Vieh, Rinder und Schafe sollen nichts zu sich nehmen, sie sollen nicht weiden und kein Wasser trinken."},
+  {"number": 8, "start": "", "text": "Sie sollen sich in Sackleinen hüllen, Mensch und Vieh, und mit aller Kraft zu Gott rufen. Und jeder soll umkehren von seinem bösen Weg und von der Gewalt, die an seinen Händen klebt."},
+  {"number": 9, "start": "", "text": "Wer weiß, vielleicht kehrt Gott um, und es tut ihm leid, und er lässt ab von seinem glühenden Zorn, sodass wir nicht umkommen.“"},
+  {"number": 10, "start": "", "text": "Als Gott sah, was sie taten, dass sie von ihrem bösen Weg umkehrten, da tat Gott das Unheil leid, das er ihnen angedroht hatte, und er tat es nicht."}
+]},
+{"number": 4, "verses": [
+  {"number": 1, "start": "p", "text": "Das missfiel Jona sehr, und er wurde zornig."},
+  {"number": 2, "start": "", "text": "Er betete zum HERRN und sagte: „Ach, HERR, habe ich das nicht gesagt, als ich noch in meinem Land war? Darum wollte ich beim ersten Mal nach Tarschisch fliehen; denn ich wusste, dass du ein gnädiger und barmherziger Gott bist, geduldig und reich an Gnade, und dass dir das Unheil leidtut.", "notes": ["So beschreibt Gott sich selbst in 2. Mose 34,6."]},
+  {"number": 3, "start": "", "text": "Und nun, HERR, nimm doch mein Leben von mir! Denn es ist besser für mich, zu sterben, als zu leben.“"},
+  {"number": 4, "start": "", "text": "Da sagte der HERR: „Ist es recht, dass du zornig bist?“", "god": [[19, 55]]},
+  {"number": 5, "start": "p", "text": "Und Jona ging aus der Stadt hinaus und setzte sich östlich der Stadt hin. Dort baute er sich eine Hütte und setzte sich darunter in den Schatten, bis er sehen würde, was in der Stadt geschah."},
+  {"number": 6, "start": "", "text": "Da ließ Gott, der HERR, eine Rizinusstaude kommen. Sie wuchs empor über Jona, um seinem Kopf Schatten zu geben und ihn von seinem Ärger zu befreien. Und Jona freute sich riesig über die Rizinusstaude.", "notes": ["Eine Pflanze mit sehr großen Blättern, die schnell wächst. Der hebräische Name „kikajon“ kommt nur hier vor."]},
+  {"number": 7, "start": "", "text": "Aber als am nächsten Tag die Morgenröte anbrach, ließ Gott einen Wurm kommen. Der stach die Rizinusstaude, sodass sie verdorrte."},
+  {"number": 8, "start": "", "text": "Und als die Sonne aufging, ließ Gott einen glühend heißen Ostwind kommen. Die Sonne stach Jona auf den Kopf, sodass ihm schwach wurde. Er wünschte sich den Tod und sagte: „Es ist besser für mich, zu sterben, als zu leben.“"},
+  {"number": 9, "start": "", "text": "Da sagte Gott zu Jona: „Ist es recht, dass du wegen der Rizinusstaude zornig bist?“ Er sagte: „Mit Recht bin ich zornig bis zum Tod!“", "god": [[23, 83]]},
+  {"number": 10, "start": "", "text": "Der HERR sagte: „Dir tut es leid um die Rizinusstaude, für die du dich nicht abgemüht hast und die du nicht großgezogen hast. In einer Nacht war sie da, und in einer Nacht ging sie zugrunde.", "god": [[16, 190]]},
+  {"number": 11, "start": "", "text": "Und mir sollte es nicht leidtun um Ninive, die große Stadt, in der mehr als hundertzwanzigtausend Menschen leben, die rechts und links nicht unterscheiden können, und dazu so viele Tiere?“", "god": [[0, 188]]}
+]}
+]
+}

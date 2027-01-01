@@ -1,0 +1,60 @@
+{
+"id": "2TH",
+"name": "2. Thessalonicher",
+"language": "de",
+"chapters": [
+{"number": 1, "verses": [
+  {"number": 1, "start": "p", "text": "Paulus, Silvanus und Timotheus an die Gemeinde der Thessalonicher in Gott, unserem Vater, und dem Herrn Jesus Christus:"},
+  {"number": 2, "start": "", "text": "Gnade euch und Frieden von Gott, unserem Vater, und dem Herrn Jesus Christus!"},
+  {"number": 3, "start": "p", "text": "Wir müssen Gott allezeit für euch danken, Brüder, so wie es angemessen ist. Denn euer Glaube wächst gewaltig, und die Liebe jedes einzelnen von euch allen zueinander nimmt zu."},
+  {"number": 4, "start": "", "text": "Darum rühmen wir selbst uns in den Gemeinden Gottes euretwegen: wegen eurer Ausdauer und eures Glaubens in all euren Verfolgungen und Nöten, die ihr ertragt."},
+  {"number": 5, "start": "", "text": "Sie sind ein Zeichen für das gerechte Gericht Gottes: Ihr sollt des Reiches Gottes für würdig gehalten werden, für das ihr ja leidet."},
+  {"number": 6, "start": "", "text": "Denn es ist gerecht bei Gott, denen, die euch bedrängen, mit Bedrängnis zu vergelten"},
+  {"number": 7, "start": "", "text": "und euch, den Bedrängten, zusammen mit uns Ruhe zu geben, wenn der Herr Jesus vom Himmel her offenbart wird mit den Engeln seiner Macht"},
+  {"number": 8, "start": "", "text": "in loderndem Feuer. Dann vollzieht er die Strafe an denen, die Gott nicht kennen und die der guten Nachricht von unserem Herrn Jesus Christus nicht gehorchen."},
+  {"number": 9, "start": "", "text": "Sie werden ihre Strafe erhalten: ewiges Verderben, weit weg vom Angesicht des Herrn und von der Herrlichkeit seiner Kraft,", "notes": ["Vergleiche Jesaja 2,10."]},
+  {"number": 10, "start": "", "text": "wenn er an jenem Tag kommt, um in seinen Heiligen verherrlicht und in allen Glaubenden bewundert zu werden – denn ihr habt ja unserem Zeugnis geglaubt."},
+  {"number": 11, "start": "", "text": "Darum beten wir auch allezeit für euch: dass unser Gott euch der Berufung für würdig hält und mit Kraft allen guten Willen und jede Tat des Glaubens vollendet."},
+  {"number": 12, "start": "", "text": "So soll der Name unseres Herrn Jesus Christus in euch verherrlicht werden und ihr in ihm, nach der Gnade unseres Gottes und des Herrn Jesus Christus."}
+]},
+{"number": 2, "verses": [
+  {"number": 1, "start": "p", "text": "Zum Kommen unseres Herrn Jesus Christus und zu unserer Sammlung bei ihm bitten wir euch aber, Brüder:"},
+  {"number": 2, "start": "", "text": "Lasst euch nicht so schnell aus der Fassung bringen und auch nicht erschrecken, weder durch einen Geist noch durch ein Wort noch durch einen Brief, der angeblich von uns ist, als ob der Tag Christi schon da wäre!", "notes": ["In den ältesten Handschriften steht „der Tag des Herrn“."]},
+  {"number": 3, "start": "", "text": "Niemand soll euch auf irgendeine Weise täuschen! Denn zuerst muss der Abfall kommen und der Mensch der Sünde offenbart werden, der Sohn des Verderbens.", "notes": ["In den ältesten Handschriften steht „der Mensch der Gesetzlosigkeit“."]},
+  {"number": 4, "start": "", "text": "Er widersetzt sich und überhebt sich über alles, was Gott oder Heiligtum genannt wird, sodass er sich als Gott in den Tempel Gottes setzt und sich selbst zum Gott erklärt.", "notes": ["Vergleiche Daniel 11,36."]},
+  {"number": 5, "start": "", "text": "Erinnert ihr euch nicht daran, dass ich euch das gesagt habe, als ich noch bei euch war?"},
+  {"number": 6, "start": "", "text": "Und jetzt wisst ihr, was ihn noch aufhält, damit er zu seiner Zeit offenbart wird."},
+  {"number": 7, "start": "", "text": "Denn das Geheimnis der Gesetzlosigkeit ist schon am Werk; nur muss der, der es jetzt noch aufhält, erst aus dem Weg sein."},
+  {"number": 8, "start": "", "text": "Und dann wird der Gesetzlose offenbart werden, den der Herr mit dem Hauch seines Mundes verzehren und durch die Erscheinung seines Kommens vernichten wird.", "notes": ["Vergleiche Jesaja 11,4."]},
+  {"number": 9, "start": "", "text": "Das Kommen dieses Menschen ist das Werk des Satans, mit aller Macht und mit Zeichen und Wundern der Lüge"},
+  {"number": 10, "start": "", "text": "und mit jeder Art von ungerechter Täuschung unter denen, die verloren gehen, weil sie die Liebe zur Wahrheit nicht angenommen haben, um gerettet zu werden."},
+  {"number": 11, "start": "", "text": "Und deshalb schickt Gott ihnen eine wirksame Verirrung, sodass sie der Lüge glauben."},
+  {"number": 12, "start": "", "text": "So werden alle gerichtet werden, die der Wahrheit nicht geglaubt haben, sondern an der Ungerechtigkeit Gefallen hatten."},
+  {"number": 13, "start": "p", "text": "Wir aber müssen Gott allezeit für euch danken, vom Herrn geliebte Brüder; denn Gott hat euch von Anfang an zur Rettung erwählt, durch die Heiligung des Geistes und den Glauben an die Wahrheit."},
+  {"number": 14, "start": "", "text": "Dazu hat er euch durch unsere gute Nachricht berufen, damit ihr die Herrlichkeit unseres Herrn Jesus Christus erlangt."},
+  {"number": 15, "start": "", "text": "Darum, Brüder, steht fest und haltet euch an die Überlieferungen, in denen ihr unterrichtet worden seid, sei es durch unser Wort oder durch unseren Brief!"},
+  {"number": 16, "start": "", "text": "Er selbst aber, unser Herr Jesus Christus, und unser Gott und Vater, der uns geliebt und uns in seiner Gnade ewigen Trost und gute Hoffnung geschenkt hat,"},
+  {"number": 17, "start": "", "text": "ermutige eure Herzen und stärke euch in jedem guten Wort und Werk!"}
+]},
+{"number": 3, "verses": [
+  {"number": 1, "start": "p", "text": "Im Übrigen, betet für uns, Brüder, dass das Wort des Herrn schnell läuft und geehrt wird, so wie auch bei euch,"},
+  {"number": 2, "start": "", "text": "und dass wir vor den verkehrten und bösen Menschen gerettet werden! Denn nicht alle haben den Glauben."},
+  {"number": 3, "start": "", "text": "Der Herr aber ist treu; er wird euch stärken und vor dem Bösen bewahren."},
+  {"number": 4, "start": "", "text": "Im Herrn vertrauen wir aber auf euch, dass ihr tut und auch weiterhin tun werdet, was wir euch auftragen."},
+  {"number": 5, "start": "", "text": "Der Herr aber lenke eure Herzen zur Liebe Gottes und zur Ausdauer Christi!"},
+  {"number": 6, "start": "p", "text": "Wir gebieten euch aber, Brüder, im Namen unseres Herrn Jesus Christus: Haltet euch fern von jedem Bruder, der unordentlich lebt und nicht nach der Überlieferung, die er von uns empfangen hat!"},
+  {"number": 7, "start": "", "text": "Denn ihr wisst selbst, wie man uns nachahmen muss: Wir haben bei euch nicht unordentlich gelebt"},
+  {"number": 8, "start": "", "text": "und haben auch nicht umsonst bei jemandem Brot gegessen, sondern in Mühe und Anstrengung Nacht und Tag gearbeitet, um niemandem von euch zur Last zu fallen."},
+  {"number": 9, "start": "", "text": "Nicht dass wir kein Recht darauf hätten, sondern wir wollten euch mit uns selbst ein Vorbild geben, damit ihr uns nachahmt."},
+  {"number": 10, "start": "", "text": "Denn auch als wir bei euch waren, haben wir euch dies geboten: Wenn jemand nicht arbeiten will, soll er auch nicht essen!"},
+  {"number": 11, "start": "", "text": "Wir hören nämlich, dass einige unter euch unordentlich leben: Sie arbeiten nicht, sondern mischen sich überall ein.", "notes": ["Im Griechischen ein Wortspiel: Sie sind nicht beschäftigt (ergazomenous), sondern umtriebig (periergazomenous)."]},
+  {"number": 12, "start": "", "text": "Solchen Leuten aber gebieten wir und ermahnen sie durch unseren Herrn Jesus Christus, dass sie in Ruhe arbeiten und ihr eigenes Brot essen."},
+  {"number": 13, "start": "", "text": "Ihr aber, Brüder, werdet nicht müde, Gutes zu tun!"},
+  {"number": 14, "start": "", "text": "Wenn aber jemand unserem Wort in diesem Brief nicht gehorcht, dann merkt ihn euch und habt keinen Umgang mit ihm, damit er sich schämt!"},
+  {"number": 15, "start": "", "text": "Doch betrachtet ihn nicht als Feind, sondern weist ihn zurecht wie einen Bruder!"},
+  {"number": 16, "start": "p", "text": "Er selbst aber, der Herr des Friedens, gebe euch den Frieden allezeit und auf jede Weise! Der Herr sei mit euch allen!"},
+  {"number": 17, "start": "", "text": "Der Gruß mit meiner eigenen Hand: Paulus. Das ist das Zeichen in jedem Brief; so schreibe ich.", "notes": ["Paulus ließ seine Briefe meist von einem Schreiber schreiben und fügte am Schluss einen Gruß in eigener Handschrift hinzu."]},
+  {"number": 18, "start": "", "text": "Die Gnade unseres Herrn Jesus Christus sei mit euch allen! Amen.", "notes": ["In jüngeren Handschriften steht unter dem Brief: „An die Thessalonicher der zweite. Geschrieben von Athen aus.“"]}
+]}
+]
+}

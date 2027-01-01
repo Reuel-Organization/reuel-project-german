@@ -1,0 +1,49 @@
+{
+"id": "HAG",
+"name": "Haggai",
+"language": "de",
+"chapters": [
+{"number": 1, "verses": [
+  {"number": 1, "start": "p", "text": "Im zweiten Jahr des Königs Darius, am ersten Tag des sechsten Monats, kam das Wort des HERRN durch den Propheten Haggai zu Serubbabel, dem Sohn Schealtiëls, dem Statthalter von Juda, und zu dem Hohen Priester Jehoschua, dem Sohn Jehozadaks:", "notes": ["Das war im August 520 v. Chr. Die Juden waren aus Babylon zurück, aber der Tempel lag noch in Trümmern, siehe Esra 4–5. Jehoschua heißt im Buch Esra „Jeschua“."]},
+  {"number": 2, "start": "", "text": "So spricht der HERR der Heerscharen: „Dieses Volk sagt: ‚Die Zeit ist noch nicht gekommen, die Zeit, das Haus des HERRN wieder aufzubauen.‘“", "god": [[37, 140]]},
+  {"number": 3, "start": "", "text": "Da kam das Wort des HERRN durch den Propheten Haggai:"},
+  {"number": 4, "start": "", "text": "„Ist es denn für euch selbst Zeit, in euren getäfelten Häusern zu wohnen, während dieses Haus in Trümmern liegt?“", "god": [[0, 113]]},
+  {"number": 5, "start": "", "text": "Und nun spricht der HERR der Heerscharen so: „Achtet darauf, wie es euch geht!", "god": [[45, 78]], "notes": ["Wörtlich: „Richtet euer Herz auf eure Wege!“"]},
+  {"number": 6, "start": "", "text": "Ihr habt viel gesät und wenig eingebracht. Ihr esst und werdet nicht satt. Ihr trinkt und habt nicht genug zu trinken. Ihr kleidet euch, und niemandem wird warm. Und wer Lohn verdient, verdient ihn für einen löchrigen Beutel.“", "god": [[0, 226]]},
+  {"number": 7, "start": "", "text": "So spricht der HERR der Heerscharen: „Achtet darauf, wie es euch geht!", "god": [[37, 70]]},
+  {"number": 8, "start": "", "text": "Geht hinauf ins Bergland, bringt Holz und baut das Haus! Dann werde ich Gefallen daran haben und mich verherrlichen“, sagt der HERR.", "god": [[0, 116]]},
+  {"number": 9, "start": "", "text": "„Ihr habt viel erwartet, und seht, es wurde wenig. Und brachtet ihr es nach Hause, so blies ich es weg. Weswegen?“, sagt der HERR der Heerscharen. „Wegen meines Hauses, das in Trümmern liegt, während jeder von euch für sein eigenes Haus rennt.", "god": [[0, 114], [147, 243]]},
+  {"number": 10, "start": "", "text": "Darum hat der Himmel über euch den Tau zurückgehalten, und die Erde hat ihren Ertrag zurückgehalten.", "god": [[0, 100]]},
+  {"number": 11, "start": "", "text": "Ich habe eine Dürre gerufen über das Land und über die Berge, über das Korn, über den neuen Wein und über das Öl und über alles, was der Erdboden hervorbringt, über Menschen und über Vieh und über alles, was die Hände erarbeiten.“", "god": [[0, 230]], "notes": ["Ein Wortspiel: Weil das Haus „in Trümmern“ (charev) liegt, kommt die „Dürre“ (chorev)."]},
+  {"number": 12, "start": "p", "text": "Da hörten Serubbabel, der Sohn Schealtiëls, der Hohe Priester Jehoschua, der Sohn Jehozadaks, und der ganze Rest des Volkes auf die Stimme des HERRN, ihres Gottes, und auf die Worte des Propheten Haggai, wie ihn der HERR, ihr Gott, gesandt hatte. Und das Volk fürchtete sich vor dem HERRN."},
+  {"number": 13, "start": "", "text": "Und Haggai, der Bote des HERRN, sagte im Auftrag des HERRN zum Volk: „Ich bin mit euch“, sagt der HERR.", "god": [[69, 87]]},
+  {"number": 14, "start": "", "text": "Und der HERR weckte den Geist Serubbabels, des Sohnes Schealtiëls, des Statthalters von Juda, und den Geist des Hohen Priesters Jehoschua, des Sohnes Jehozadaks, und den Geist des ganzen Restes des Volkes. Sie kamen und machten sich an die Arbeit am Haus des HERRN der Heerscharen, ihres Gottes,"},
+  {"number": 15, "start": "", "text": "am vierundzwanzigsten Tag des sechsten Monats, im zweiten Jahr des Königs Darius."}
+]},
+{"number": 2, "verses": [
+  {"number": 1, "start": "p", "text": "Am einundzwanzigsten Tag des siebten Monats kam das Wort des HERRN durch den Propheten Haggai:", "notes": ["Das war der letzte Tag des Laubhüttenfests, im Oktober 520 v. Chr."]},
+  {"number": 2, "start": "", "text": "„Sag doch zu Serubbabel, dem Sohn Schealtiëls, dem Statthalter von Juda, und zu dem Hohen Priester Jehoschua, dem Sohn Jehozadaks, und zum Rest des Volkes:", "god": [[0, 155]]},
+  {"number": 3, "start": "", "text": "Wer ist unter euch noch übrig, der dieses Haus in seiner früheren Herrlichkeit gesehen hat? Und wie seht ihr es jetzt? Ist es nicht wie nichts in euren Augen?", "god": [[0, 158]]},
+  {"number": 4, "start": "", "text": "Nun aber sei stark, Serubbabel“, sagt der HERR, „und sei stark, Jehoschua, Sohn Jehozadaks, du Hoher Priester, und sei stark, du ganzes Volk des Landes“, sagt der HERR, „und arbeitet! Denn ich bin mit euch“, sagt der HERR der Heerscharen.", "god": [[0, 31], [48, 152], [169, 206]]},
+  {"number": 5, "start": "", "text": "„Das Wort, das ich mit euch vereinbart habe, als ihr aus Ägypten auszogt, und mein Geist bleiben in eurer Mitte. Habt keine Angst!“", "god": [[0, 131]]},
+  {"number": 6, "start": "", "text": "Denn so spricht der HERR der Heerscharen: „Noch einmal, in kurzer Zeit, erschüttere ich den Himmel und die Erde, das Meer und das Trockene.", "god": [[42, 139]], "notes": ["Siehe Hebräer 12,26–27."]},
+  {"number": 7, "start": "", "text": "Ich erschüttere alle Völker, und die Schätze aller Völker kommen herbei, und ich fülle dieses Haus mit Herrlichkeit“, sagt der HERR der Heerscharen.", "god": [[0, 116]], "notes": ["Wörtlich: „das Kostbare aller Völker“. Früher übersetzte man: „der Ersehnte aller Völker kommt“, und dachte an den Messias."]},
+  {"number": 8, "start": "", "text": "„Mir gehört das Silber und mir das Gold“, sagt der HERR der Heerscharen.", "god": [[0, 40]]},
+  {"number": 9, "start": "", "text": "„Größer wird die künftige Herrlichkeit dieses Hauses sein als die frühere“, sagt der HERR der Heerscharen. „Und an diesem Ort gebe ich Frieden“, sagt der HERR der Heerscharen.", "god": [[0, 74], [107, 143]]},
+  {"number": 10, "start": "p", "text": "Am vierundzwanzigsten Tag des neunten Monats, im zweiten Jahr des Darius, kam das Wort des HERRN zu dem Propheten Haggai:", "notes": ["Das war im Dezember 520 v. Chr."]},
+  {"number": 11, "start": "", "text": "So spricht der HERR der Heerscharen: „Frag doch die Priester nach einer Weisung und sag:", "god": [[37, 88]]},
+  {"number": 12, "start": "", "text": "‚Wenn jemand heiliges Fleisch im Zipfel seines Gewands trägt und mit seinem Zipfel Brot berührt oder Gekochtes oder Wein oder Öl oder irgendeine Speise, wird das dadurch heilig?‘“ Die Priester antworteten und sagten: „Nein.“", "god": [[0, 179]]},
+  {"number": 13, "start": "", "text": "Da sagte Haggai: „Wenn jemand, der sich an einem Toten unrein gemacht hat, irgendetwas davon berührt, wird es dann unrein?“ Die Priester antworteten und sagten: „Es wird unrein.“"},
+  {"number": 14, "start": "", "text": "Haggai antwortete und sagte: „So ist dieses Volk und so ist diese Nation vor mir“, sagt der HERR, „und so ist alles Werk ihrer Hände. Und was sie dort darbringen, ist unrein.", "god": [[29, 81], [98, 174]]},
+  {"number": 15, "start": "", "text": "Nun aber achtet doch darauf, was von diesem Tag an geschieht und was zuvor war: Bevor man am Tempel des HERRN Stein auf Stein legte,", "god": [[0, 132]]},
+  {"number": 16, "start": "", "text": "wie ging es euch da? Kam man zu einem Kornhaufen von zwanzig Maß, so waren es zehn. Kam man zur Kelter, um fünfzig Krüge zu schöpfen, so waren es zwanzig.", "god": [[0, 154]]},
+  {"number": 17, "start": "", "text": "Ich schlug euch mit Getreidebrand und mit Mehltau und mit Hagel, alles Werk eurer Hände. Doch ihr seid nicht zu mir umgekehrt“, sagt der HERR.", "god": [[0, 126]], "notes": ["Vergleiche Amos 4,9."]},
+  {"number": 18, "start": "", "text": "„Achtet doch darauf, was von diesem Tag an geschieht, vom vierundzwanzigsten Tag des neunten Monats an, von dem Tag, an dem der Grundstein des Tempels des HERRN gelegt wurde! Achtet darauf!", "god": [[0, 189]]},
+  {"number": 19, "start": "", "text": "Ist die Saat noch im Speicher? Und auch Weinstock, Feigenbaum, Granatapfelbaum und Ölbaum haben nichts getragen. Doch von diesem Tag an will ich segnen.“", "god": [[0, 153]]},
+  {"number": 20, "start": "p", "text": "Und das Wort des HERRN kam zum zweiten Mal zu Haggai, am vierundzwanzigsten Tag des Monats:"},
+  {"number": 21, "start": "", "text": "„Sag zu Serubbabel, dem Statthalter von Juda: Ich erschüttere den Himmel und die Erde.", "god": [[0, 86]]},
+  {"number": 22, "start": "", "text": "Ich stürze den Thron der Königreiche um und vernichte die Macht der Königreiche der Völker. Ich stürze die Wagen um und die, die darauf fahren. Pferde und Reiter sinken zu Boden, einer durch das Schwert des anderen.", "god": [[0, 215]]},
+  {"number": 23, "start": "", "text": "An jenem Tag“, sagt der HERR der Heerscharen, „nehme ich dich, Serubbabel, Sohn Schealtiëls, mein Diener“, sagt der HERR, „und mache dich zu einem Siegelring. Denn dich habe ich erwählt“, sagt der HERR der Heerscharen.", "god": [[0, 13], [46, 105], [122, 186]], "notes": ["Bei Serubbabels Großvater Jojachin hatte Gott den Siegelring abgezogen, siehe Jeremia 22,24. Serubbabel steht in den Stammbäumen Jesu, siehe Matthäus 1,12–13 und Lukas 3,27."]}
+]}
+]
+}

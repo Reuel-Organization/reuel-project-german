@@ -1,0 +1,60 @@
+{
+"id": "NAM",
+"name": "Nahum",
+"language": "de",
+"chapters": [
+{"number": 1, "verses": [
+  {"number": 1, "start": "p", "text": "Ausspruch über Ninive. Das Buch der Vision Nahums aus Elkosch.", "notes": ["Ninive war die Hauptstadt der Assyrer, die viele Völker grausam unterdrückten. Es fiel 612 v. Chr. „Nahum“ heißt „Trost“."]},
+  {"number": 2, "start": "q", "text": "Ein eifersüchtiger und vergeltender Gott ist der HERR.\nDer HERR übt Vergeltung und ist voll Zorn.\nDer HERR übt Vergeltung an seinen Gegnern,\ner trägt es seinen Feinden nach."},
+  {"number": 3, "start": "l", "text": "Der HERR ist geduldig und groß an Kraft,\naber der HERR lässt keineswegs ungestraft.\nIn Wirbelwind und Sturm geht sein Weg,\nund Wolken sind der Staub unter seinen Füßen."},
+  {"number": 4, "start": "l", "text": "Er droht dem Meer und trocknet es aus,\nund alle Ströme lässt er versiegen.\nBaschan und Karmel verwelken,\nund die Blüte des Libanon verwelkt."},
+  {"number": 5, "start": "l", "text": "Berge beben vor ihm,\nund die Hügel zerfließen.\nDie Erde hebt sich vor seinem Angesicht,\nder Erdkreis und alle, die auf ihm wohnen."},
+  {"number": 6, "start": "l", "text": "Wer kann vor seinem Grimm bestehen,\nund wer kann in der Glut seines Zorns standhalten?\nSeine Wut ergießt sich wie Feuer,\nund die Felsen zerbersten vor ihm."},
+  {"number": 7, "start": "l", "text": "Gut ist der HERR,\neine Zuflucht am Tag der Not,\nund er kennt die, die sich bei ihm bergen."},
+  {"number": 8, "start": "l", "text": "Doch mit einer Flut, die alles überschwemmt,\nmacht er ihrer Stätte ein Ende,\nund seine Feinde jagt er in die Finsternis."},
+  {"number": 9, "start": "q", "text": "Was plant ihr gegen den HERRN?\nEr macht ein Ende!\nDie Not kommt nicht zweimal."},
+  {"number": 10, "start": "l", "text": "Denn wären sie auch wie verschlungene Dornen\nund wie betrunken von ihrem Wein,\nsie werden gefressen\nwie ganz dürre Stoppeln.", "notes": ["Der Vers ist schwer zu verstehen."]},
+  {"number": 11, "start": "l", "text": "Aus dir, Ninive, ging einer hervor,\nder Böses plant gegen den HERRN,\neiner, der Nichtswürdiges rät.", "notes": ["Wohl der König von Assyrien, zum Beispiel Sanherib, siehe 2. Könige 18–19."]},
+  {"number": 12, "start": "q", "text": "So spricht der HERR:\n„Mögen sie auch vollzählig und noch so viele sein,\nsie werden doch abgemäht und sind dahin.\nHabe ich dich gebeugt, Juda,\nso beuge ich dich nicht noch einmal.", "god": [[21, 178]]},
+  {"number": 13, "start": "l", "text": "Und nun zerbreche ich sein Joch, das auf dir liegt,\nund deine Fesseln zerreiße ich.“", "god": [[0, 84]]},
+  {"number": 14, "start": "l", "text": "Über dich, König von Ninive, hat der HERR befohlen:\n„Von deinem Namen soll es nicht mehr Nachkommen geben.\nAus dem Haus deiner Götter\nrotte ich geschnitzte und gegossene Bilder aus.\nIch bereite dein Grab,\ndenn du bist nichts wert.“", "god": [[52, 231]]},
+  {"number": 15, "start": "q", "text": "Seht, auf den Bergen die Füße des Freudenboten,\nder Frieden verkündet!\nFeiere deine Feste, Juda,\nerfülle deine Gelübde!\nDenn nie wieder zieht der Nichtswürdige durch dein Land;\ner ist ganz und gar ausgerottet.", "notes": ["Siehe Jesaja 52,7. In der hebräischen Bibel beginnt hier Kapitel 2."]}
+]},
+{"number": 2, "verses": [
+  {"number": 1, "start": "q", "text": "Ein Zerstörer zieht gegen dich herauf!\nBewache die Festung,\nbeobachte den Weg,\ngürte die Hüften,\nnimm deine ganze Kraft zusammen!", "notes": ["Das ist Spott über Ninive."]},
+  {"number": 2, "start": "l", "text": "Denn der HERR stellt die Pracht Jakobs wieder her\nwie die Pracht Israels;\ndenn Plünderer haben sie geplündert\nund ihre Weinranken vernichtet."},
+  {"number": 3, "start": "q", "text": "Rot sind die Schilde seiner Helden,\nin Scharlach gekleidet die tapferen Männer.\nWie Feuer blitzt der Stahl der Wagen\nam Tag, an dem er sich rüstet,\nund die Speere werden geschwungen.", "notes": ["Hier zieht das Heer heran, das Ninive erobert. Wörtlich: „die Zypressen“, aus deren Holz man Speere machte."]},
+  {"number": 4, "start": "l", "text": "Durch die Straßen rasen die Wagen,\nsie jagen über die Plätze.\nSie sehen aus wie Fackeln,\nwie Blitze fahren sie dahin."},
+  {"number": 5, "start": "l", "text": "Er denkt an seine Vornehmen;\nsie stolpern auf ihrem Weg.\nSie eilen zu ihrer Mauer,\nund das Schutzdach ist aufgestellt.", "notes": ["Unter einem Schutzdach griffen Soldaten die Mauer einer Stadt an."]},
+  {"number": 6, "start": "l", "text": "Die Tore der Flüsse öffnen sich,\nund der Palast wankt."},
+  {"number": 7, "start": "l", "text": "Es ist beschlossen:\nDie Stadt wird entblößt, wird weggeführt,\nund ihre Dienerinnen klagen wie Tauben\nund schlagen sich an die Brust."},
+  {"number": 8, "start": "l", "text": "Ninive war wie ein Teich voll Wasser\nseit den Tagen, da es besteht.\nJetzt aber fliehen sie.\n„Halt! Bleibt stehen!“\nDoch niemand dreht sich um."},
+  {"number": 9, "start": "l", "text": "Raubt Silber, raubt Gold!\nEndlos sind die Schätze,\neine Fülle von allen kostbaren Dingen."},
+  {"number": 10, "start": "l", "text": "Leere, Verwüstung und Zerstörung!\nDas Herz zerschmilzt, die Knie wanken.\nAlle Hüften zittern,\nund alle Gesichter glühen.", "notes": ["Oder: „alle Gesichter werden bleich“, siehe Joel 2,6."]},
+  {"number": 11, "start": "q", "text": "Wo ist nun das Versteck der Löwen,\ndie Weide der jungen Löwen,\nwo der Löwe umherging und die Löwin,\nwo das Löwenjunge war, und niemand schreckte sie auf?", "notes": ["Der Löwe ist ein Bild für Assyrien, das andere Völker ausraubte."]},
+  {"number": 12, "start": "l", "text": "Der Löwe raubte genug für seine Jungen\nund würgte für seine Löwinnen.\nEr füllte seine Höhlen mit Raub\nund seine Verstecke mit Beute."},
+  {"number": 13, "start": "l", "text": "„Sieh, ich gehe gegen dich vor“, sagt der HERR der Heerscharen.\n„Ich lasse deine Wagen in Rauch aufgehen,\nund das Schwert frisst deine jungen Löwen.\nIch rotte deinen Raub von der Erde aus,\nund nicht mehr hört man\ndie Stimme deiner Boten.“", "god": [[0, 31], [64, 238]]}
+]},
+{"number": 3, "verses": [
+  {"number": 1, "start": "q", "text": "Wehe der Stadt voll Blut!\nGanz voll Lüge und Gewalt,\ndas Rauben hört nicht auf!"},
+  {"number": 2, "start": "l", "text": "Knallen von Peitschen, Rasseln von Rädern,\njagende Pferde und springende Wagen!"},
+  {"number": 3, "start": "l", "text": "Reiter stürmen, Schwerter flammen,\nSpeere blitzen!\nViele Erschlagene, Haufen von Leichen,\nund kein Ende der Toten;\nman stolpert über ihre Leiber!"},
+  {"number": 4, "start": "l", "text": "Und das alles wegen der vielen Hurerei der Hure,\nder anmutigen Schönheit, der Meisterin der Zauberei,\ndie Völker durch ihre Hurerei verkaufte\nund Sippen durch ihre Zauberei.", "notes": ["Ninive wird wie eine Frau dargestellt, die andere mit falscher Freundschaft anlockt und dann ausbeutet."]},
+  {"number": 5, "start": "l", "text": "„Sieh, ich gehe gegen dich vor“, sagt der HERR der Heerscharen.\n„Ich hebe deinen Rocksaum hoch bis über dein Gesicht,\nund ich lasse Völker deine Nacktheit sehen\nund Königreiche deine Schande.", "god": [[0, 31], [64, 191]]},
+  {"number": 6, "start": "l", "text": "Ich werfe Unrat auf dich und verachte dich\nund stelle dich zur Schau.", "god": [[0, 69]]},
+  {"number": 7, "start": "l", "text": "Und alle, die dich sehen,\nwerden vor dir fliehen und sagen:\n‚Ninive ist verwüstet! Wer hat Mitleid mit ihr?‘\nWoher soll ich Tröster für dich suchen?“", "god": [[0, 149]]},
+  {"number": 8, "start": "q", "text": "Bist du besser als No-Amon,\ndas an den Nilarmen lag,\nringsum von Wasser umgeben,\ndessen Bollwerk das Meer war,\ndessen Mauer das Wasser?", "notes": ["Die ägyptische Stadt Theben, die die Assyrer selbst 663 v. Chr. erobert hatten."]},
+  {"number": 9, "start": "l", "text": "Kusch war seine Stärke und Ägypten – ohne Ende!\nPut und die Libyer waren seine Helfer."},
+  {"number": 10, "start": "l", "text": "Doch auch sie musste in die Verbannung,\nging in die Gefangenschaft.\nAuch ihre kleinen Kinder wurden zerschmettert\nan allen Straßenecken.\nÜber ihre Angesehenen warf man das Los,\nund alle ihre Großen wurden mit Ketten gefesselt."},
+  {"number": 11, "start": "l", "text": "Auch du wirst betrunken und musst dich verstecken;\nauch du wirst Zuflucht vor dem Feind suchen."},
+  {"number": 12, "start": "l", "text": "Alle deine Festungen sind Feigenbäume\nmit reifen Frühfeigen:\nWenn man sie schüttelt,\nfallen sie dem in den Mund, der sie essen will."},
+  {"number": 13, "start": "l", "text": "Sieh, deine Krieger in deiner Mitte sind wie Frauen.\nDeinen Feinden stehen die Tore deines Landes\nweit offen.\nFeuer frisst deine Torriegel."},
+  {"number": 14, "start": "l", "text": "Schöpf dir Wasser für die Belagerung!\nVerstärke deine Festungen!\nTritt in den Lehm und stampfe den Ton!\nNimm die Ziegelform!"},
+  {"number": 15, "start": "l", "text": "Dort wird das Feuer dich fressen,\ndas Schwert wird dich ausrotten,\nes wird dich fressen wie der Springer.\nWerde zahlreich wie die Springer,\nwerde zahlreich wie die Heuschrecken!", "notes": ["Zu den Namen der Heuschrecken siehe Joel 1,4."]},
+  {"number": 16, "start": "l", "text": "Du hast mehr Händler,\nals Sterne am Himmel sind.\nDie Springer häuten sich und fliegen davon."},
+  {"number": 17, "start": "l", "text": "Deine Wächter sind wie Heuschrecken,\ndeine Beamten wie ein Schwarm von Grashüpfern,\ndie sich an einem kalten Tag\nauf den Mauern niederlassen.\nGeht die Sonne auf, so fliegen sie weg,\nund niemand weiß, wo sie sind."},
+  {"number": 18, "start": "l", "text": "Deine Hirten schlummern, König von Assyrien,\ndeine Mächtigen liegen da.\nDein Volk ist auf den Bergen zerstreut,\nund niemand sammelt es."},
+  {"number": 19, "start": "l", "text": "Für deinen Bruch gibt es keine Linderung,\nunheilbar ist deine Wunde.\nAlle, die die Nachricht von dir hören,\nklatschen über dich in die Hände.\nDenn über wen ist deine Bosheit nicht\nunaufhörlich hinweggegangen?"}
+]}
+]
+}

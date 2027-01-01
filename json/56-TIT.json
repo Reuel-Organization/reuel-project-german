@@ -1,0 +1,59 @@
+{
+"id": "TIT",
+"name": "Titus",
+"language": "de",
+"chapters": [
+{"number": 1, "verses": [
+  {"number": 1, "start": "p", "text": "Paulus, Diener Gottes und Apostel von Jesus Christus, für den Glauben der Auserwählten Gottes und die Erkenntnis der Wahrheit, die zur Frömmigkeit führt,"},
+  {"number": 2, "start": "", "text": "in der Hoffnung auf ewiges Leben, das Gott, der nicht lügt, vor ewigen Zeiten verheißen hat."},
+  {"number": 3, "start": "", "text": "Zu seiner eigenen Zeit aber hat er sein Wort offenbart durch die Verkündigung, die mir im Auftrag Gottes, unseres Retters, anvertraut worden ist,"},
+  {"number": 4, "start": "", "text": "an Titus, sein echtes Kind im gemeinsamen Glauben: Gnade, Barmherzigkeit und Frieden von Gott, dem Vater, und dem Herrn Jesus Christus, unserem Retter!", "notes": ["In den ältesten Handschriften steht kürzer „Gnade und Frieden“ und „Christus Jesus“."]},
+  {"number": 5, "start": "p", "text": "Deshalb habe ich dich in Kreta zurückgelassen: damit du in Ordnung bringst, was noch fehlt, und in jeder Stadt Älteste einsetzt, wie ich es dir aufgetragen habe."},
+  {"number": 6, "start": "", "text": "Ein Ältester soll untadelig sein, Mann einer einzigen Frau, und gläubige Kinder haben, denen man nicht Zügellosigkeit vorwerfen kann oder dass sie sich nicht unterordnen."},
+  {"number": 7, "start": "", "text": "Denn ein Aufseher muss als Verwalter Gottes untadelig sein: nicht eigensinnig, nicht jähzornig, kein Trinker, nicht gewalttätig, nicht auf schmutzigen Gewinn aus,"},
+  {"number": 8, "start": "", "text": "sondern gastfreundlich, dem Guten zugetan, besonnen, gerecht, heilig und beherrscht."},
+  {"number": 9, "start": "", "text": "Er soll sich an das zuverlässige Wort halten, wie es der Lehre entspricht, damit er fähig ist, sowohl mit der gesunden Lehre zu ermutigen als auch die zurechtzuweisen, die widersprechen."},
+  {"number": 10, "start": "p", "text": "Denn es gibt viele Aufsässige, Schwätzer und Betrüger, besonders unter den Juden.", "notes": ["Wörtlich: „die aus der Beschneidung“. Gemeint sind Lehrer jüdischer Herkunft, die die Beschneidung für alle forderten."]},
+  {"number": 11, "start": "", "text": "Ihnen muss man den Mund stopfen; denn sie bringen ganze Familien durcheinander und lehren um schmutzigen Gewinns willen, was sich nicht gehört."},
+  {"number": 12, "start": "", "text": "Einer von ihnen, ihr eigener Prophet, hat gesagt: „Kreter sind immer Lügner, wilde Tiere, faule Bäuche.“", "notes": ["Der Satz stammt wohl von Epimenides, einem Dichter aus Kreta (um 600 vor Christus)."]},
+  {"number": 13, "start": "", "text": "Dieses Zeugnis ist wahr. Aus diesem Grund weise sie streng zurecht, damit sie im Glauben gesund werden"},
+  {"number": 14, "start": "", "text": "und sich nicht mit jüdischen Legenden und Geboten von Menschen beschäftigen, die sich von der Wahrheit abwenden!"},
+  {"number": 15, "start": "", "text": "Den Reinen ist alles rein. Den Unreinen aber und Ungläubigen ist nichts rein, sondern sowohl ihr Denken als auch ihr Gewissen ist verunreinigt."},
+  {"number": 16, "start": "", "text": "Sie behaupten, Gott zu kennen, aber mit ihren Taten verleugnen sie ihn. Sie sind abscheulich und ungehorsam und zu jedem guten Werk unfähig."}
+]},
+{"number": 2, "verses": [
+  {"number": 1, "start": "p", "text": "Du aber rede, was der gesunden Lehre entspricht!"},
+  {"number": 2, "start": "", "text": "Die älteren Männer sollen nüchtern sein, würdig, besonnen, gesund im Glauben, in der Liebe und in der Ausdauer."},
+  {"number": 3, "start": "", "text": "Ebenso sollen die älteren Frauen in ihrem Verhalten so sein, wie es Heiligen entspricht, nicht verleumderisch, nicht dem vielen Wein versklavt, Lehrerinnen des Guten."},
+  {"number": 4, "start": "", "text": "So können sie die jungen Frauen anleiten, ihre Männer zu lieben, ihre Kinder zu lieben,"},
+  {"number": 5, "start": "", "text": "besonnen und rein zu sein, für das Haus zu sorgen, gütig zu sein und sich ihren eigenen Männern unterzuordnen, damit das Wort Gottes nicht beschimpft wird."},
+  {"number": 6, "start": "", "text": "Ebenso ermahne die jüngeren Männer, besonnen zu sein!"},
+  {"number": 7, "start": "", "text": "Zeige dich selbst in allem als Vorbild guter Taten! In der Lehre zeige Unverfälschtheit, Würde und Aufrichtigkeit,"},
+  {"number": 8, "start": "", "text": "ein gesundes, untadeliges Wort, damit der Gegner beschämt wird, weil er nichts Schlechtes über euch sagen kann!"},
+  {"number": 9, "start": "p", "text": "Die Sklaven sollen sich ihren eigenen Herren in allem unterordnen, ihnen gefallen, nicht widersprechen,"},
+  {"number": 10, "start": "", "text": "nichts unterschlagen, sondern volle gute Treue beweisen, damit sie der Lehre Gottes, unseres Retters, in allem Ehre machen.", "notes": ["Zur Sklaverei vergleiche die Anmerkung zu Epheser 6,5."]},
+  {"number": 11, "start": "p", "text": "Denn die Gnade Gottes ist erschienen, die allen Menschen Rettung bringt."},
+  {"number": 12, "start": "", "text": "Sie erzieht uns dazu, dass wir uns von der Gottlosigkeit und den weltlichen Begierden lossagen und besonnen und gerecht und fromm in der jetzigen Weltzeit leben."},
+  {"number": 13, "start": "", "text": "Dabei warten wir auf die selige Hoffnung und das Erscheinen der Herrlichkeit unseres großen Gottes und Retters Jesus Christus."},
+  {"number": 14, "start": "", "text": "Er hat sich selbst für uns gegeben, um uns von aller Gesetzlosigkeit zu erlösen und sich ein Volk zu reinigen, das ihm als besonderes Eigentum gehört und eifrig gute Taten tut.", "notes": ["Vergleiche 2. Mose 19,5 und 5. Mose 7,6."]},
+  {"number": 15, "start": "", "text": "Das sollst du sagen und dazu ermahnen und mit allem Nachdruck zurechtweisen! Niemand soll dich verachten!"}
+]},
+{"number": 3, "verses": [
+  {"number": 1, "start": "p", "text": "Erinnere sie daran, sich den Mächten und Gewalten unterzuordnen, zu gehorchen und zu jedem guten Werk bereit zu sein,"},
+  {"number": 2, "start": "", "text": "niemanden zu beschimpfen, friedfertig zu sein, freundlich nachgebend und allen Menschen gegenüber volle Sanftmut zu zeigen!"},
+  {"number": 3, "start": "", "text": "Denn auch wir waren früher unverständig, ungehorsam, verirrt, Sklaven von vielerlei Begierden und Vergnügungen. Wir lebten in Bosheit und Neid, waren verhasst und hassten einander."},
+  {"number": 4, "start": "", "text": "Als aber die Güte und die Menschenliebe Gottes, unseres Retters, erschien,"},
+  {"number": 5, "start": "", "text": "da rettete er uns, nicht aufgrund von Taten, die wir in Gerechtigkeit getan hatten, sondern nach seiner Barmherzigkeit, durch das Bad der Wiedergeburt und der Erneuerung durch den Heiligen Geist."},
+  {"number": 6, "start": "", "text": "Ihn hat er durch Jesus Christus, unseren Retter, reichlich auf uns ausgegossen,"},
+  {"number": 7, "start": "", "text": "damit wir, durch seine Gnade gerecht gesprochen, Erben des ewigen Lebens werden, wie wir es hoffen."},
+  {"number": 8, "start": "", "text": "Das Wort ist zuverlässig, und ich will, dass du dich dafür fest einsetzt, damit die, die an Gott glauben, darauf bedacht sind, gute Taten zu tun. Das ist gut und nützlich für die Menschen."},
+  {"number": 9, "start": "", "text": "Törichten Streitfragen aber und Stammbäumen und Streitereien und Kämpfen um das Gesetz geh aus dem Weg! Denn sie sind nutzlos und sinnlos."},
+  {"number": 10, "start": "", "text": "Einen Menschen, der die Gemeinde spaltet, weise nach einer ersten und zweiten Ermahnung ab!"},
+  {"number": 11, "start": "", "text": "Du weißt ja, dass ein solcher Mensch auf falschem Weg ist und sündigt und sich selbst das Urteil spricht."},
+  {"number": 12, "start": "p", "text": "Wenn ich Artemas oder Tychikus zu dir schicke, dann beeile dich, zu mir nach Nikopolis zu kommen! Denn ich habe beschlossen, dort den Winter zu verbringen.", "notes": ["Nikopolis lag an der Westküste Griechenlands."]},
+  {"number": 13, "start": "", "text": "Den Gesetzeskundigen Zenas und Apollos statte mit Eifer für die Reise aus, damit es ihnen an nichts fehlt!"},
+  {"number": 14, "start": "", "text": "Aber auch unsere Leute sollen lernen, gute Taten zu tun, wo es dringend nötig ist, damit sie nicht ohne Frucht bleiben."},
+  {"number": 15, "start": "p", "text": "Es grüßen dich alle, die bei mir sind. Grüße die, die uns im Glauben lieben! Die Gnade sei mit euch allen! Amen.", "notes": ["In jüngeren Handschriften steht unter dem Brief: „An Titus, den ersten gewählten Aufseher der Gemeinde der Kreter. Geschrieben von Nikopolis in Mazedonien aus.“"]}
+]}
+]
+}

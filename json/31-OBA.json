@@ -1,0 +1,30 @@
+{
+"id": "OBA",
+"name": "Obadja",
+"language": "de",
+"chapters": [
+{"number": 1, "verses": [
+  {"number": 1, "start": "p", "text": "Die Vision Obadjas.\nSo spricht der Herr, HERR, über Edom:\nEine Botschaft haben wir vom HERRN gehört,\nund ein Bote ist unter die Völker gesandt:\n„Steht auf! Lasst uns gegen es aufstehen zum Kampf!“", "notes": ["Edom, das Volk Esaus, lebte in den Bergen südöstlich vom Toten Meer. Die Verse 1–4 stehen fast gleich in Jeremia 49,14–16."]},
+  {"number": 2, "start": "q", "text": "„Sieh, ich mache dich klein unter den Völkern,\ntief verachtet bist du.", "god": [[0, 70]]},
+  {"number": 3, "start": "l", "text": "Der Übermut deines Herzens hat dich getäuscht,\ndich, der du in den Klüften der Felsen wohnst,\nhoch oben ist dein Wohnsitz,\nder du in deinem Herzen sagst:\n‚Wer stürzt mich hinunter auf die Erde?‘", "god": [[0, 194]]},
+  {"number": 4, "start": "l", "text": "Auch wenn du so hoch aufsteigst wie der Adler\nund wenn du dein Nest zwischen die Sterne setzt,\nvon dort stürze ich dich hinunter“, sagt der HERR.", "god": [[0, 129]]},
+  {"number": 5, "start": "q", "text": "„Wenn Diebe über dich kommen\noder Räuber in der Nacht –\nwie bist du vernichtet! –,\nstehlen sie nicht nur, bis sie genug haben?\nWenn Winzer über dich kommen,\nlassen sie nicht eine Nachlese übrig?", "god": [[0, 194]]},
+  {"number": 6, "start": "l", "text": "Wie ist Esau durchwühlt,\nwie sind seine Verstecke durchsucht!", "god": [[0, 61]]},
+  {"number": 7, "start": "l", "text": "Bis an die Grenze treiben dich\nalle deine Verbündeten.\nDeine Freunde täuschen dich\nund überwältigen dich.\nDie, die dein Brot essen, legen dir eine Falle.\nEs ist keine Einsicht in ihm.", "god": [[0, 183]]},
+  {"number": 8, "start": "l", "text": "An jenem Tag“, sagt der HERR,\n„lasse ich da nicht die Weisen aus Edom verschwinden\nund die Einsicht vom Bergland Esaus?", "god": [[0, 13], [30, 119]]},
+  {"number": 9, "start": "l", "text": "Und deine Helden, Teman, erschrecken,\ndamit jeder vom Bergland Esaus ausgerottet wird\ndurch das Morden.", "god": [[0, 103]]},
+  {"number": 10, "start": "q", "text": "Wegen der Gewalttat an deinem Bruder Jakob\nbedeckt dich Schande,\nund du wirst ausgerottet für immer.", "god": [[0, 100]], "notes": ["Esau (Edom) und Jakob (Israel) waren Brüder, siehe 1. Mose 25,24–26."]},
+  {"number": 11, "start": "l", "text": "An dem Tag, als du dabeistandest,\nan dem Tag, als Fremde sein Heer wegführten\nund Ausländer in seine Tore kamen\nund über Jerusalem das Los warfen,\nda warst auch du wie einer von ihnen.", "god": [[0, 184]], "notes": ["Wohl 587/586 v. Chr., als die Babylonier Jerusalem zerstörten."]},
+  {"number": 12, "start": "l", "text": "Doch schau nicht zu am Tag deines Bruders,\nam Tag seines Unglücks!\nUnd freu dich nicht über die Söhne Judas\nam Tag ihres Untergangs!\nUnd reiß den Mund nicht auf\nam Tag der Not!", "god": [[0, 176]], "notes": ["Obadja redet, als geschehe es gerade: So hätte Edom nicht handeln dürfen."]},
+  {"number": 13, "start": "l", "text": "Zieh nicht ein ins Tor meines Volkes\nam Tag ihres Verderbens!\nSchau nicht auch du auf sein Unheil\nam Tag seines Verderbens!\nUnd streck nicht die Hand aus nach seinem Besitz\nam Tag seines Verderbens!", "god": [[0, 198]]},
+  {"number": 14, "start": "l", "text": "Und stell dich nicht an den Kreuzweg,\num seine Flüchtlinge niederzumachen!\nUnd liefere seine Entronnenen nicht aus\nam Tag der Not!", "god": [[0, 130]]},
+  {"number": 15, "start": "q", "text": "Denn nah ist der Tag des HERRN\nüber alle Völker.\nWie du getan hast, so wird dir getan.\nDein Tun fällt auf deinen Kopf zurück.", "god": [[0, 125]]},
+  {"number": 16, "start": "l", "text": "Denn wie ihr getrunken habt\nauf meinem heiligen Berg,\nso werden alle Völker immerzu trinken.\nSie trinken und schlürfen\nund sind, als wären sie nie gewesen.", "god": [[0, 155]], "notes": ["Gemeint ist der Becher des Zorns, siehe Jeremia 25,15–28."]},
+  {"number": 17, "start": "q", "text": "Doch auf dem Berg Zion wird es Rettung geben,\nund er wird heilig sein.\nDas Haus Jakob nimmt seinen Besitz\nwieder in Besitz.", "god": [[0, 123]]},
+  {"number": 18, "start": "l", "text": "Das Haus Jakob wird zum Feuer,\ndas Haus Josef zur Flamme\nund das Haus Esau zu Stoppeln.\nSie zünden sie an und verzehren sie,\nund vom Haus Esau\nbleibt keiner übrig“,\ndenn der HERR hat geredet.", "god": [[0, 163]]},
+  {"number": 19, "start": "q", "text": "Die aus dem Negev nehmen das Bergland Esaus in Besitz\nund die aus dem westlichen Hügelland das Land der Philister.\nSie nehmen das Gebiet Efraims in Besitz\nund das Gebiet von Samaria,\nund Benjamin nimmt Gilead ein."},
+  {"number": 20, "start": "l", "text": "Und die Verbannten dieses Heeres der Israeliten,\ndie unter den Kanaanitern sind bis nach Zarpat,\nund die Verbannten Jerusalems, die in Sefarad sind,\nnehmen die Städte des Negev in Besitz.", "notes": ["Zarpat liegt an der Küste bei Sidon, siehe 1. Könige 17,9. Sefarad ist wohl Sardes in Kleinasien."]},
+  {"number": 21, "start": "l", "text": "Dann ziehen Retter auf den Berg Zion hinauf,\num das Bergland Esaus zu richten,\nund dem HERRN wird die Königsherrschaft gehören."}
+]}
+]
+}

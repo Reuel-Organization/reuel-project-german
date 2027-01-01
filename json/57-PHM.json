@@ -1,0 +1,34 @@
+{
+"id": "PHM",
+"name": "Philemon",
+"language": "de",
+"chapters": [
+{"number": 1, "verses": [
+  {"number": 1, "start": "p", "text": "Paulus, ein Gefangener von Christus Jesus, und der Bruder Timotheus an Philemon, unseren geliebten Mitarbeiter,"},
+  {"number": 2, "start": "", "text": "und an Aphia, die geliebte, und an Archippus, unseren Mitstreiter, und an die Gemeinde in deinem Haus:", "notes": ["In den ältesten Handschriften steht „Aphia, die Schwester“."]},
+  {"number": 3, "start": "", "text": "Gnade euch und Frieden von Gott, unserem Vater, und dem Herrn Jesus Christus!"},
+  {"number": 4, "start": "p", "text": "Ich danke meinem Gott allezeit, wenn ich in meinen Gebeten an dich denke;"},
+  {"number": 5, "start": "", "text": "denn ich höre von deiner Liebe und deinem Glauben, die du gegenüber dem Herrn Jesus und zu allen Heiligen hast."},
+  {"number": 6, "start": "", "text": "Ich bete, dass deine Gemeinschaft im Glauben wirksam wird, indem du all das Gute erkennst, das in euch ist auf Christus Jesus hin.", "notes": ["In den ältesten Handschriften steht „in uns“ statt „in euch“."]},
+  {"number": 7, "start": "", "text": "Denn wir haben viel Freude und Trost durch deine Liebe; denn durch dich, Bruder, sind die Herzen der Heiligen erfrischt worden.", "notes": ["In den ältesten Handschriften steht „ich hatte viel Freude“."]},
+  {"number": 8, "start": "p", "text": "Darum könnte ich dir zwar in Christus mit großer Offenheit befehlen, was sich gehört;"},
+  {"number": 9, "start": "", "text": "aber um der Liebe willen bitte ich lieber, ich, so wie ich bin: Paulus, ein alter Mann, jetzt aber auch ein Gefangener von Jesus Christus."},
+  {"number": 10, "start": "", "text": "Ich bitte dich für mein Kind Onesimus, das ich in meinen Fesseln gezeugt habe.", "notes": ["Paulus hat Onesimus im Gefängnis zum Glauben an Jesus geführt."]},
+  {"number": 11, "start": "", "text": "Früher war er dir unnütz, jetzt aber ist er dir und mir nützlich. Ihn schicke ich dir zurück.", "notes": ["Ein Wortspiel: Der Name Onesimus heißt „der Nützliche“."]},
+  {"number": 12, "start": "", "text": "Nimm du ihn auf, das heißt: mein eigenes Herz!"},
+  {"number": 13, "start": "", "text": "Ich hätte ihn gern bei mir behalten, damit er mir an deiner Stelle in den Fesseln für die gute Nachricht dient."},
+  {"number": 14, "start": "", "text": "Aber ohne deine Zustimmung wollte ich nichts tun, damit dein gutes Werk nicht wie aus Zwang geschieht, sondern freiwillig."},
+  {"number": 15, "start": "", "text": "Denn vielleicht wurde er darum für kurze Zeit von dir getrennt, damit du ihn für ewig zurückbekommst,"},
+  {"number": 16, "start": "", "text": "nicht mehr als Sklaven, sondern als mehr als einen Sklaven: als geliebten Bruder. Das ist er besonders für mich, wie viel mehr aber für dich, sowohl als Mensch wie auch im Herrn!", "notes": ["Wörtlich: „im Fleisch und im Herrn“."]},
+  {"number": 17, "start": "p", "text": "Wenn du mich also für deinen Freund und Partner hältst, dann nimm ihn auf wie mich!"},
+  {"number": 18, "start": "", "text": "Wenn er dich aber irgendwie geschädigt hat oder dir etwas schuldet, dann rechne das mir an!"},
+  {"number": 19, "start": "", "text": "Ich, Paulus, schreibe es mit meiner eigenen Hand: Ich werde es bezahlen. Ich will dir ja nicht sagen, dass du mir auch dich selbst schuldest."},
+  {"number": 20, "start": "", "text": "Ja, Bruder, lass mich im Herrn Nutzen von dir haben! Erfrische mein Herz im Herrn!", "notes": ["In den ältesten Handschriften steht am Ende „in Christus“."]},
+  {"number": 21, "start": "", "text": "Weil ich auf deinen Gehorsam vertraue, schreibe ich dir. Ich weiß, dass du sogar mehr tun wirst, als ich sage."},
+  {"number": 22, "start": "", "text": "Zugleich aber bereite auch eine Unterkunft für mich vor! Denn ich hoffe, dass ich euch durch eure Gebete geschenkt werde."},
+  {"number": 23, "start": "p", "text": "Es grüßen dich Epaphras, mein Mitgefangener in Christus Jesus,"},
+  {"number": 24, "start": "", "text": "Markus, Aristarch, Demas und Lukas, meine Mitarbeiter."},
+  {"number": 25, "start": "", "text": "Die Gnade unseres Herrn Jesus Christus sei mit eurem Geist! Amen.", "notes": ["In jüngeren Handschriften steht unter dem Brief: „An Philemon. Geschrieben von Rom aus durch den Haussklaven Onesimus.“"]}
+]}
+]
+}
