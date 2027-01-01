@@ -6,7 +6,7 @@ Eine vollständige Bibel in heutigem Deutsch, übersetzt aus dem Hebräischen, A
 >
 > [Johannes 3](books/43-Johannes.md#kapitel-3)
 
-**[Jetzt lesen](books)** · [1. Mose](books/01-1-Mose.md) · [Psalmen](books/19-Psalmen.md) · [Johannes](books/43-Johannes.md) · Englische Schwesterausgabe: [reuel-project-english](https://github.com/deveglantin/reuel-project-english)
+**[Jetzt lesen](books)** · [1. Mose](books/01-1-Mose.md) · [Psalmen](books/19-Psalmen.md) · [Johannes](books/43-Johannes.md) · Englische Schwesterausgabe: [reuel-project-english](https://github.com/Reuel-Organization/reuel-project-english)
 
 *In English: a complete Bible in today's German, translated from the Hebrew, Aramaic and Greek with AI, not yet approved by a person. Free under CC BY-SA 4.0.*
 
@@ -51,13 +51,13 @@ Der Name Gottes, die vier Buchstaben JHWH, ist mit „der HERR“ wiedergegeben,
 
 ## Einen Fehler gefunden?
 
-Bitte [eröffne ein Issue](https://github.com/deveglantin/reuel-project-german/issues) und nenne den Vers, was daran falsch ist und, wenn du kannst, warum: welches Wort im Urtext, welches Wörterbuch oder welche andere Übersetzung. Besonders willkommen sind Hinweise von Menschen, die Hebräisch oder Griechisch lesen.
+Bitte [eröffne ein Issue](https://github.com/Reuel-Organization/reuel-project-german/issues) und nenne den Vers, was daran falsch ist und, wenn du kannst, warum: welches Wort im Urtext, welches Wörterbuch oder welche andere Übersetzung. Besonders willkommen sind Hinweise von Menschen, die Hebräisch oder Griechisch lesen.
 
 ## Lizenz
 
 © 2026–2027 Reuel Project. Die Übersetzung und ihre Anmerkungen sind frei unter [Creative Commons Namensnennung – Weitergabe unter gleichen Bedingungen 4.0](LICENSE) (CC BY-SA 4.0). Du darfst sie kopieren, drucken, weitergeben, verkaufen und verändern, solange du
 
-1. die Quelle nennst, zum Beispiel: „Reuel Project, CC BY-SA 4.0, github.com/deveglantin/reuel-project-german“,
+1. die Quelle nennst, zum Beispiel: „Reuel Project, CC BY-SA 4.0, github.com/Reuel-Organization/reuel-project-german“,
 2. angibst, wenn du etwas geändert hast, und
 3. deine veränderte Fassung unter derselben Lizenz weitergibst.
 
