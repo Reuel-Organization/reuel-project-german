@@ -49,9 +49,13 @@ Die Verse sind wie in den meisten englischen Bibeln gezählt. Wo die hebräische
 
 Der Name Gottes, die vier Buchstaben JHWH, ist mit „der HERR“ wiedergegeben, wie in der Lutherbibel.
 
-## Einen Fehler gefunden?
+## Einen Fehler gefunden? Einen besseren Vorschlag?
 
 Bitte [eröffne ein Issue](https://github.com/Reuel-Organization/reuel-project-german/issues) und nenne den Vers, was daran falsch ist und, wenn du kannst, warum: welches Wort im Urtext, welches Wörterbuch oder welche andere Übersetzung. Besonders willkommen sind Hinweise von Menschen, die Hebräisch oder Griechisch lesen.
+
+Wer sich mit GitHub auskennt, kann auch einen Pull Request mit seinem Wortlaut in [`aligned/`](aligned) öffnen; die anderen Dateien werden daraus erzeugt.
+
+Niemand außer dem Eigentümerkonto dieses Projekts kann den Text hier ändern. Jeder Vorschlag wird zuerst angesehen, und nur was angenommen wird, kommt hinein. Was du vorschlägst, steht unter derselben Lizenz wie der Rest.
 
 ## Lizenz
 
